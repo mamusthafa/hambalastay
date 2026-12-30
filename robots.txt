@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the sitemap URL with your final GitHub Pages or custom domain
+# Sitemap: https://your-username.github.io/hambalastay/sitemap.xml
